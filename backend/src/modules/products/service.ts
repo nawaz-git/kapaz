@@ -2,6 +2,7 @@ import type { HydratedDocument } from "mongoose";
 import mongoose from "mongoose";
 
 import { ApiError } from "../../lib/api-error.js";
+import { removeProductFromCarts } from "../cart/service.js";
 import { Product, type ProductDocument } from "./model.js";
 import { buildProductQuery } from "./query.js";
 import type { CreateProductInput, ListProductsQuery } from "./schemas.js";
@@ -106,4 +107,5 @@ export async function deleteProductByOwner(id: string, ownerId: string) {
   }
 
   await product.deleteOne();
+  await removeProductFromCarts(id);
 }
