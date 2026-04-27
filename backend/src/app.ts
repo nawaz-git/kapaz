@@ -4,6 +4,7 @@ import express from "express";
 
 import { env } from "./config/env.js";
 import { errorHandler, notFoundHandler } from "./middleware/error-handler.js";
+import { authRouter } from "./modules/auth/routes.js";
 
 export const app = express();
 
@@ -19,6 +20,8 @@ app.use(cookieParser());
 app.get("/api/health", (_req, res) => {
   res.json({ data: { status: "ok" } });
 });
+
+app.use("/api/auth", authRouter);
 
 app.use("/api", notFoundHandler);
 app.use(errorHandler);
