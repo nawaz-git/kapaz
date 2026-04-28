@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Big_Shoulders, DM_Sans } from "next/font/google";
 
 import { AppShell } from "@/components/layout";
+import { AppProviders } from "@/state/app-providers";
 import "./globals.css";
 
 const display = Big_Shoulders({
@@ -37,7 +38,9 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${display.variable} ${body.variable} h-full antialiased`}>
       <body>
-        <AppShell>{children}</AppShell>
+        <AppProviders>
+          <AppShell>{children}</AppShell>
+        </AppProviders>
       </body>
     </html>
   );
