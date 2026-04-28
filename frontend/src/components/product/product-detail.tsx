@@ -166,7 +166,7 @@ export function ProductDetail({ productId, returnToPath }: ProductDetailProps) {
             <div className="mt-5 flex flex-wrap items-end gap-3">
               <p className="text-2xl font-semibold text-foreground">{formatPrice(product.price)}</p>
               <p className="pb-1 text-sm font-medium text-muted-foreground">
-                Inclusive of all storefront charm.
+                Price includes applicable taxes.
               </p>
             </div>
 

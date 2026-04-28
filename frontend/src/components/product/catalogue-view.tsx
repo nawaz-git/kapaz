@@ -253,7 +253,7 @@ export function CatalogueView() {
           <div className="grid min-w-0 gap-5">
             <div className="flex flex-wrap items-center gap-3">
               <p className="text-sm text-muted-foreground">
-                {catalogue.loading ? "Fetching fresh tees..." : `${total} product${total === 1 ? "" : "s"}`}
+                {catalogue.loading ? "Loading products..." : `${total} product${total === 1 ? "" : "s"}`}
               </p>
 
               <Button

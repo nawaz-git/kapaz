@@ -12,6 +12,8 @@ const seedOwner = {
   password: "Password123!",
 };
 
+const seedProductNames = seedProducts.map((product) => product.name);
+
 async function upsertSeedOwner() {
   const passwordHash = await bcrypt.hash(seedOwner.password, 12);
 
@@ -44,6 +46,18 @@ async function seed() {
   let inserted = 0;
   let updated = 0;
 
+  const smokeCleanup = await Product.deleteMany({
+    $or: [
+      { name: /smoke/i },
+      { imageUrl: /^https?:\/\/(?:www\.)?example\.com\//i },
+    ],
+  });
+
+  const staleSeedCleanup = await Product.deleteMany({
+    ownerId: owner._id,
+    name: { $nin: seedProductNames },
+  });
+
   for (const product of seedProducts) {
     const result = await Product.updateOne(
       {
@@ -69,7 +83,7 @@ async function seed() {
   }
 
   console.log(
-    `Seed complete: ${seedProducts.length} products checked, ${inserted} inserted, ${updated} updated.`,
+    `Seed complete: ${seedProducts.length} products checked, ${inserted} inserted, ${updated} updated, ${smokeCleanup.deletedCount + staleSeedCleanup.deletedCount} removed.`,
   );
 }
 

@@ -17,9 +17,6 @@ export function BrandMark({ compact = false }: { compact?: boolean }) {
         <span className="block font-display text-2xl font-black leading-none tracking-[0.08em] text-foreground">
           {BRAND.wordmark}
         </span>
-        <span className="hidden text-[10px] font-semibold uppercase tracking-[0.12em] text-muted-foreground sm:block">
-          Cotton goods
-        </span>
       </span>
     </Link>
   );

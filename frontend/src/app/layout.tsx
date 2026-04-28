@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Big_Shoulders, DM_Sans } from "next/font/google";
-
 import { AppShell } from "@/components/layout";
 import { AppProviders } from "@/state/app-providers";
 import "./globals.css";

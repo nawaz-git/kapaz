@@ -95,7 +95,7 @@ export function AuthCard({ mode }: AuthCardProps) {
         <div className="pt-2">
           <p className="text-sm font-semibold uppercase text-ochre-dark">{BRAND.wordmark}</p>
           <h1 className="mt-3 max-w-xl font-display text-5xl font-black leading-[0.94] text-foreground sm:text-6xl">
-            {isLogin ? "Sign in to keep your cotton run moving." : "Create your Kapaz account."}
+            {isLogin ? "Sign in to manage your Kapaz account." : "Create your Kapaz account."}
           </h1>
           <p className="mt-5 max-w-lg text-base text-muted-foreground">
             {isLogin
