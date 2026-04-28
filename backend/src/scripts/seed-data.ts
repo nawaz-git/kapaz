@@ -17,8 +17,7 @@ export const seedProducts: SeedProduct[] = [
     colour: "Black",
     price: 599,
     quantity: 18,
-    imageUrl:
-      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
+    imageUrl: "/products/black-crew.png?v=20260428",
     description:
       "Mid-weight cotton crew neck t-shirt with a clean everyday fit.",
   },
@@ -29,8 +28,7 @@ export const seedProducts: SeedProduct[] = [
     colour: "Green",
     price: 799,
     quantity: 12,
-    imageUrl:
-      "https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?auto=format&fit=crop&w=900&q=80",
+    imageUrl: "/products/green-polo.png?v=20260428",
     description:
       "Structured polo t-shirt in breathable pique cotton for smart casual wear.",
   },
@@ -41,8 +39,7 @@ export const seedProducts: SeedProduct[] = [
     colour: "White",
     price: 549,
     quantity: 15,
-    imageUrl:
-      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=80",
+    imageUrl: "/products/white-v-neck.png?v=20260428",
     description:
       "Soft white v-neck t-shirt with a relaxed drape and smooth finish.",
   },
@@ -53,8 +50,7 @@ export const seedProducts: SeedProduct[] = [
     colour: "Navy",
     price: 699,
     quantity: 9,
-    imageUrl:
-      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=80",
+    imageUrl: "/products/navy-oversized.png?v=20260428",
     description:
       "Oversized navy t-shirt with dropped shoulders and dense cotton jersey.",
   },
@@ -65,8 +61,7 @@ export const seedProducts: SeedProduct[] = [
     colour: "Coral",
     price: 649,
     quantity: 11,
-    imageUrl:
-      "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=900&q=80",
+    imageUrl: "/products/coral-crop.png?v=20260428",
     description:
       "Cropped cotton t-shirt with a bright coral tone and ribbed neckline.",
   },
@@ -77,8 +72,7 @@ export const seedProducts: SeedProduct[] = [
     colour: "Grey",
     price: 749,
     quantity: 7,
-    imageUrl:
-      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80",
+    imageUrl: "/products/grey-henley.png?v=20260428",
     description:
       "Three-button henley t-shirt in heather grey with a fitted profile.",
   },
@@ -89,8 +83,7 @@ export const seedProducts: SeedProduct[] = [
     colour: "Maroon",
     price: 679,
     quantity: 10,
-    imageUrl:
-      "https://images.unsplash.com/photo-1618354691438-25bc04584c23?auto=format&fit=crop&w=900&q=80",
+    imageUrl: "/products/maroon-longline.png?v=20260428",
     description:
       "Longline t-shirt with a curved hem and rich maroon garment dye.",
   },
@@ -101,8 +94,7 @@ export const seedProducts: SeedProduct[] = [
     colour: "Lavender",
     price: 629,
     quantity: 13,
-    imageUrl:
-      "https://images.unsplash.com/photo-1554568218-0f1715e72254?auto=format&fit=crop&w=900&q=80",
+    imageUrl: "/products/lavender-relaxed.png?v=20260428",
     description:
       "Relaxed lavender t-shirt made from soft combed cotton jersey.",
   },
@@ -113,8 +105,7 @@ export const seedProducts: SeedProduct[] = [
     colour: "Olive",
     price: 579,
     quantity: 16,
-    imageUrl:
-      "https://images.unsplash.com/photo-1564859228273-274232fdb516?auto=format&fit=crop&w=900&q=80",
+    imageUrl: "/products/olive-pocket.png?v=20260428",
     description:
       "Olive pocket t-shirt with reinforced stitching and a classic straight fit.",
   },
@@ -125,8 +116,7 @@ export const seedProducts: SeedProduct[] = [
     colour: "Blue",
     price: 899,
     quantity: 8,
-    imageUrl:
-      "https://images.unsplash.com/photo-1506629905607-d9d297d26d30?auto=format&fit=crop&w=900&q=80",
+    imageUrl: "/products/blue-performance.png?v=20260428",
     description:
       "Lightweight performance t-shirt with stretch and quick-dry comfort.",
   },
