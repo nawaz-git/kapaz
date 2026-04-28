@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+:root {
+  --cream: oklch(97% 0.013 78);
+  --bone: oklch(93% 0.011 75);
+  --bone-deep: oklch(88% 0.013 72);
+  --ink: oklch(11% 0.01 50);
+  --ink-muted: oklch(40% 0.012 58);
+  --stone: oklch(74% 0.011 65);
+  --stone-light: oklch(85% 0.01 70);
+  --ochre: oklch(70% 0.148 68);
+  --ochre-light: oklch(93% 0.042 72);
+  --ochre-dark: oklch(52% 0.14 62);
+  --destructive: oklch(45% 0.13 22);
+  --destructive-soft: oklch(95% 0.03 22);
+
+  --background: var(--cream);
+  --foreground: var(--ink);
+  --surface: var(--bone);
+  --surface-raised: var(--cream);
+  --border: var(--stone-light);
+  --muted: var(--bone-deep);
+  --muted-foreground: var(--ink-muted);
+  --primary: var(--ochre);
+  --primary-foreground: var(--ink);
+  --ring: var(--ochre);
+  --radius: 6px;
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-bone: var(--bone);
+  --color-bone-deep: var(--bone-deep);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-stone: var(--stone);
+  --color-stone-light: var(--stone-light);
+  --color-ochre: var(--ochre);
+  --color-ochre-light: var(--ochre-light);
+  --color-ochre-dark: var(--ochre-dark);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-destructive-soft: var(--destructive-soft);
+  --font-sans: var(--font-kapaz-body), sans-serif;
+  --font-display: var(--font-kapaz-display), sans-serif;
+  --radius-sm: 4px;
+  --radius-md: var(--radius);
+  --radius-lg: 10px;
+  --shadow-card: 0 2px 8px oklch(11% 0.01 50 / 0.08);
+  --shadow-warm: 0 4px 16px oklch(70% 0.148 68 / 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--background);
+  color: var(--foreground);
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100%;
+  background:
+    linear-gradient(180deg, oklch(93% 0.042 72 / 0.48), transparent 320px),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-kapaz-body), sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+::selection {
+  background: var(--ochre);
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled,
+[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 3px;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+.kapaz-display {
+  font-family: var(--font-kapaz-display), sans-serif;
+  font-weight: 800;
+  letter-spacing: 0;
+}
